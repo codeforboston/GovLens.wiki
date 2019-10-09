@@ -11,10 +11,11 @@ Attendees:
 * New members!
 
 ### Notes
-
-
-### Open Questions
 * 
 
-### Issues Folks Are Working On This Week
--[] 
+### Open Questions
+* Which design framework 
+
+### Issues Folks Are Working On In Between Sessions:
+
+-[] Add instructions for booting back up after it's turned off (i.e., start virtual env and run manage.py)
