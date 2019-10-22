@@ -3,6 +3,7 @@ Attendees:
 
 * Michael
 * Balaji
+* Chris
 
 Notes:
 ===
