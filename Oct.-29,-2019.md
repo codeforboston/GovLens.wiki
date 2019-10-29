@@ -17,3 +17,5 @@ New:
 
 Notes:
 ===
+
+* Set up read-only AWS accounts for folks. [Sign in is here](https://314573699368.signin.aws.amazon.com/console)
