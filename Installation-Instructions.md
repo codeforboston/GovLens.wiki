@@ -1,5 +1,3 @@
-## Installation instructions
-
 Install python3 if you haven't installed it yet.
 ```bash
 python3 --version
